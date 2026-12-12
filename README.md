@@ -10,12 +10,12 @@
 
 ### 👨‍💻 About Me
 
- 🎓 Computer Engineering Student from Iran 🇮🇷
- 💻 Passionate about Programming & Technology
- ☕ Currently learning Java
- 🚀 Interested in Software Development
- 🧠 Always learning, always growing
- 🎯 Goal: Become a Professional Developer
+- 🎓 Computer Engineering Student from Iran 🇮🇷
+- 💻 Passionate about Programming & Technology
+- ☕ Currently learning Java
+- 🚀 Interested in Software Development
+- 🧠 Always learning, always growing
+- 🎯 Goal: Become a Professional Developer
 
 ---
 
