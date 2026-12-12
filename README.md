@@ -1,16 +1,42 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Xolo48/XOLO48** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🖤 Hi, I'm Xolo48
 
-Here are some ideas to get you started:
+### 🎓 Computer Engineering Student | 💻 Programmer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Code • Learn • Improve • Dream Big*
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Computer Engineering Student from Iran 🇮🇷
+- 💻 Passionate about Programming & Technology
+- ☕ Currently learning Java
+- 🚀 Interested in Software Development
+- 🧠 Always learning, always growing
+- 🎯 Goal: Become a Professional Developer
+
+---
+
+### 🛠️ Technologies & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,html,css,cs,git,github,vscode" />
+</p>
+
+---
+
+### 🎮 My Interests
+
+⚽ Football | 🎮 Gaming | 💻 Technology | 👨‍💻 Programming
+
+---
+
+### 📊 My GitHub Journey
+
+*Every expert was once a beginner.*
+
+Stay focused. Keep coding.
+
+</div>
