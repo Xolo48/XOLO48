@@ -1,4 +1,7 @@
 <div align="center">
+  <img src="./banner.png" width="100%" alt="Xolo48 Banner"/>
+</div>
+<div align="center">
 
 # 🖤 Hi, I'm Xolo48
 
